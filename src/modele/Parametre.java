@@ -1,7 +1,5 @@
 package modele;
 
-import java.lang.reflect.Parameter;
-
 public class Parametre {
     private String nom,type;
 

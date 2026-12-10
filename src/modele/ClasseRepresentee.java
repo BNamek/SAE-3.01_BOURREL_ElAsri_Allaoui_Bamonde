@@ -2,7 +2,6 @@ package modele;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.zip.CheckedOutputStream;
 
 public class ClasseRepresentee {
     private String nom;
@@ -34,26 +33,26 @@ public class ClasseRepresentee {
     }
 
     public String getNom() {
-        return nom;
+        return this.nom;
     }
 
     public NatureClasse getNature() {
-        return nature;
+        return this.nature;
     }
 
     public Visibilite getVisibilite() {
-        return visibilite;
+        return this.visibilite;
     }
 
     public List<Attribut> getAttributs() {
-        return attributs;
+        return this.attributs;
     }
 
     public List<Methode> getMethodes() {
-        return methodes;
+        return this.methodes;
     }
 
     public List<Constructeur> getConstructeurs() {
-        return constructeurs;
+        return this.constructeurs;
     }
 }

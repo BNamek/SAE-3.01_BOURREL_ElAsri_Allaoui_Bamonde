@@ -3,5 +3,6 @@ package modele;
 public enum Visibilite {
     PUBLIC,
     PRIVATE,
-    PROTECTED
+    PROTECTED,
+    PACKAGE //Pour les string
 }

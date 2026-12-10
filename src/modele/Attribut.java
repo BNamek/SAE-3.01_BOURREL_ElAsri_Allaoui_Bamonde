@@ -24,7 +24,15 @@ public class Attribut {
 
     public String toString(){
         String res = "";
-        res += " - "+this.nom+" : "+this.type;
+        if (this.visibilite==Visibilite.PUBLIC){
+            res += " + "+this.nom+" : "+this.type;
+        } else if (this.visibilite==Visibilite.PRIVATE){
+            res += " - "+this.nom+" : "+this.type;
+        } else if (this.visibilite==Visibilite.PROTECTED){
+            res += " # "+this.nom+" : "+this.type;
+        }else {
+            res += " ~ "+this.nom+" : "+this.type;
+        }
         return res;
     }
 }
