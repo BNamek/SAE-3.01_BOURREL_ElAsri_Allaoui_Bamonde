@@ -13,7 +13,7 @@ import static org.junit.jupiter.api.Assertions.assertSame;
 
 public class TestAnalyseurRelation {
     @Test
-    void testHeritageEntreDeuxClasses() {
+    void test1_Heritage_Entre_2_Classes() {
         AnalyseurRelation analyseur = new AnalyseurRelation();
         ClasseRepresentee classeA =
                 new ClasseRepresentee(A.class.getName(), NatureClasse.CLASSE, Visibilite.PUBLIC);
