@@ -30,8 +30,6 @@ public class Attribut {
             res += " - "+this.nom+" : "+this.type;
         } else if (this.visibilite==Visibilite.PROTECTED){
             res += " # "+this.nom+" : "+this.type;
-        }else {
-            res += " ~ "+this.nom+" : "+this.type;
         }
         return res;
     }
