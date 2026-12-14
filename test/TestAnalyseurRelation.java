@@ -11,6 +11,8 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertSame;
 
 public class TestAnalyseurRelation {
+
+    // Vérifie que l'analyseur détecte l'héritage déclaré par A extends E.
     @Test
     void test1_Heritage_Entre_2_Classes() {
         AnalyseurRelation analyseur = new AnalyseurRelation();
@@ -32,6 +34,7 @@ public class TestAnalyseurRelation {
         assertEquals(NatureRelation.HERITAGE, relation.getNature(), "A doit hériter de E.");
     }
 
+    // Vérifie que le lien entre D et l'interface C qu'elle étend est un héritage.
     @Test
     void test2_Heritage_Entre_2_Interfaces() {
         AnalyseurRelation analyseur = new AnalyseurRelation();
@@ -53,6 +56,7 @@ public class TestAnalyseurRelation {
         assertEquals(NatureRelation.HERITAGE, relation.getNature(), "D doit hériter de C.");
     }
 
+    // Vérifie que le lien créé par A implements C est une implémentation.
     @Test
     void test3_Implementation_1_Interface() {
         AnalyseurRelation analyseur = new AnalyseurRelation();
@@ -74,6 +78,7 @@ public class TestAnalyseurRelation {
         assertEquals(NatureRelation.IMPLEMENTATION, relation.getNature(), "A doit implémenter C.");
     }
 
+    // Vérifie que l'attribut privé f de type F crée une association de A vers F.
     @Test
     void test4_Association_Par_Un_Attribut() {
         AnalyseurRelation analyseur = new AnalyseurRelation();
@@ -96,6 +101,7 @@ public class TestAnalyseurRelation {
                 "L'attribut f doit créer une association de A vers F.");
     }
 
+    // Vérifie que l'analyseur ignore les liens dont la cible est absente du modèle.
     @Test
     void test5_Aucune_Relation_Si_A_Est_Seule() {
         AnalyseurRelation analyseur = new AnalyseurRelation();
@@ -110,6 +116,7 @@ public class TestAnalyseurRelation {
         assertEquals(0, relations.size(), "Les cibles de A sont absentes du modèle.");
     }
 
+    // Vérifie que deux relations de natures différentes peuvent relier B à A.
     @Test
     void test6_Heritage_Et_Association_Vers_La_Meme_Classe() {
         AnalyseurRelation analyseur = new AnalyseurRelation();
@@ -144,6 +151,7 @@ public class TestAnalyseurRelation {
         assertEquals(1, nombreAssociations, "Une association doit être détectée.");
     }
 
+    // Vérifie que l'analyseur renvoie une liste vide quand les deux maps sont vides.
     @Test
     void test7_Aucune_Relation_Si_Les_Maps_Sont_Vides() {
         AnalyseurRelation analyseur = new AnalyseurRelation();
@@ -152,5 +160,4 @@ public class TestAnalyseurRelation {
 
         assertEquals(0, relations.size(), "Sans classe à analyser, la liste doit être vide.");
     }
-
 }
