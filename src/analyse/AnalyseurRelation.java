@@ -81,7 +81,6 @@
 
         /**
          * Méthode d'ajouter une association lorsqu’un attribut déclaré a pour type une classe ou une interface analysée
-         *
          */
         private void ajouterAssociations(Class<?> classe, Map<String, ClasseRepresentee> classesRepresentees, List<Relation> relations){
             // La source est le type qui déclare les attributs.
