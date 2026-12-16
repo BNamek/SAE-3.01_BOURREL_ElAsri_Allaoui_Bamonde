@@ -23,12 +23,12 @@ public class Controlleur {
     private AnalyseurRelation analyseurRelation;
 
     //Stocker les classes
-    private GestionnaireClasse gestionnaireClasse;
+    private GestionnaireClasses gestionnaireClasse;
 
     //Stocker les relations
-    private GestionnaireRelation gestionnaireRelation;
+    private GestionnaireRelations gestionnaireRelation;
 
-    public Controlleur(Analyseur al, AnalyseurRelation ar, GestionnaireClasse gc, GestionnaireRelation gr) {
+    public Controlleur(Analyseur al, AnalyseurRelation ar, GestionnaireClasses gc, GestionnaireRelations gr) {
         this.analyseur = al;
         this.analyseurRelation = ar;
         this.gestionnaireClasse = gc;
