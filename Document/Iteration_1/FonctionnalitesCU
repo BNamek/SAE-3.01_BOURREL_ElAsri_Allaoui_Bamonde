@@ -22,6 +22,3 @@ On cherche les liens d’héritage et d’implémentation entre les types
 analysés. Si un attribut a pour type une classe ou une interface
 du modèle, on ajoute une association.
 
-Test d’intégration
-Avec le package exemple, on s’attend à trouver 5 types et 4 relations.
-Par exemple, Chien hérite d’Animal et implémente Mangeur.
