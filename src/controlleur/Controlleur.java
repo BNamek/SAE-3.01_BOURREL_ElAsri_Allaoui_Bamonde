@@ -56,13 +56,13 @@ public class Controlleur {
             ClasseRepresentee cr = new ClasseRepresentee(nom, natureClasse, visibilite);
 
             //On génère les attributs de la classe
-            genererAttributs(classe, cr);
+            this.genererAttributs(classe, cr);
 
             //On génère les méthodes de la classe
-            genererMethodes(classe, cr);
+            this.genererMethodes(classe, cr);
 
-            //On génère les constructeurs de la classe
-            genererConstructeurs(classe, cr);
+            //On stocke la classe Java et sa représentation
+            this.gestionnaireClasse.ajouterClasse(classe, cr);
         }
 
         //On récupère la Map contenant les classes Java
